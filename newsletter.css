@@ -1,0 +1,96 @@
+
+
+/* ====================== SEÇÃO: NEWSLETTER ====================== */
+.newsletter-section {
+    background: #040406;
+    padding: 6rem 5%;
+}
+
+.newsletter-card {
+    max-width: 800px;
+    margin: 0 auto;
+    background: linear-gradient(135deg, rgba(15, 15, 20, 0.7) 0%, rgba(5, 5, 5, 0.9) 100%);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 4rem 3rem;
+    border-radius: 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.newsletter-glow {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    bottom: -50%;
+    right: -20%;
+    background: radial-gradient(circle, rgba(139, 92, 246, 0.08) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.newsletter-card h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #ffffff;
+    letter-spacing: -0.5px;
+}
+
+.newsletter-card p {
+    color: #94a3b8;
+    max-width: 550px;
+    margin: 0 auto 2.5rem;
+}
+
+.newsletter-form {
+    display: flex;
+    gap: 1rem;
+    max-width: 550px;
+    margin: 0 auto 1.25rem;
+}
+
+.input-group {
+    position: relative;
+    flex-grow: 1;
+}
+
+.input-icon {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #475569;
+    font-size: 1rem;
+}
+
+.newsletter-form input {
+    width: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 1rem 1rem 1rem 2.75rem;
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-family: inherit;
+    transition: all 0.3s ease;
+}
+
+.newsletter-form input:focus {
+    outline: none;
+    border-color: #818cf8;
+    background: rgba(0, 0, 0, 0.6);
+    box-shadow: 0 0 15px rgba(129, 140, 248, 0.15);
+}
+
+.newsletter-spam-notice {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.8rem;
+    color: #475569;
+}
+
+.footer-main{
+    padding: 3rem 5%;
+    color: #475569;
+text-align:center;
+}

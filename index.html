@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | A Minha Evolução como Desenvolvedora Web</title>
+    
+    <meta name="description" content="Documentando a minha jornada técnica, pensamentos sobre código, arquitetura e engenharia de software.">
+    <meta name="author" content="Rute Uamusse">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Blog | A Minha Evolução como Desenvolvedora">
+    <meta property="og:description" content="Pensamentos sobre código, cultura e arquitetura por Rute Uamusse.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=500&q=80">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="sobre.css">
+    <link rel="stylesheet" href="artigos.css">
+    <link rel="stylesheet" href="newsletter.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header class="header-container">
+        <div class="logo"><i class="fas fa-code"></i><span>Rute</span>Uamusse<span class="badge-blog">BLOG</span></div>
+        <nav class="nav-desktop" role="navigation">
+            <a href="#inicio" aria-current="page"><i class="fas fa-home"></i> Início</a>
+                <a href="#artigos"><i class="fas fa-newspaper"></i> Artigos</a>
+                <a href="#sobre"><i class="fas fa-info-circle"></i> Sobre o Blog</a>
+                <a href="https://rute97.github.io/Meu-Portfolio-Profissional/"><i class="fas fa-user"></i> Portfólio</a>
+                <a href="#newsletter" class="news"><i class="fas fa-envelope"></i> Newsletter</a>
+        </nav>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="nav-mobile" id="navMobile" role="navigation">
+            <div>
+               
+                <a href="#inicio" aria-current="page"><i class="fas fa-home"></i> Início</a>
+                <a href="#artigos"><i class="fas fa-newspaper"></i> Artigos</a>
+                <a href="#sobre"><i class="fas fa-info-circle"></i> Sobre o Blog</a>
+                <a href="https://rute97.github.io/Meu-Portfolio-Profissional/" target="_blank"><i class="fas fa-user"></i> Portfólio</a>
+                <a href="#newsletter"><i class="fas fa-envelope"></i> Newsletter</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="inicio" class="hero-bg animate fade-zoom">
+            <div class="hero-overlay"></div>
+            
+            <div class="hero-content">
+                <div class="tech-badge">
+                    <span class="badge-text">Pensamentos sobre código, cultura e arquitetura</span>
+                </div>
+
+                <h1>A minha evolução como <span class="text-gradient">Desenvolvedora Web</span></h1>
+                
+                <p>
+                    Uma jornada construída com estudo, prática, erros conscientes e a convicção
+                    de que tecnologia deve servir pessoas, educação e contexto.
+                </p>
+                
+                <div class="hero-buttons">
+                    <a href="#artigos" class="btn btn-primary">
+                        <span>Começar a Ler</span>
+                        <i class="fas fa-arrow-down icon-arrow"></i>
+                    </a>
+                    <a href="#sobre" class="btn btn-secondary">
+                        <i class="fas fa-user"></i> 
+                        <span>Conhecer a Autora</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="scroll-indicator">
+                <div class="mouse"><div class="wheel"></div></div>
+            </div>
+        </section>
+
+        <section id="artigos" class="artigos-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Conteúdo Recente</span>
+                    <h2>Artigos em Destaque</h2>
+
+                </div>
+                
+                <div class="artigos-grid">
+                   <article class="artigo-card">
+                        <header class="artigo-meta">
+                            <span class="artigo-tag">JavaScript</span>
+                            <span class="artigo-time">5 min de leitura</span>
+                        </header>
+                        
+                        <h3 class="artigo-title">
+                            <a href="conteudo.html?artigo=js">Dominando a Performance com Closures e Escopo no JS Moderno</a>
+                        </h3>
+                        
+                        <p class="artigo-excerpt">
+                            Uma análise profunda sobre como o motor do navegador gerencia memória e como você pode evitar memory leaks comuns.
+                        </p>
+                        
+                        <footer class="artigo-footer">
+                            <span class="artigo-date">18 de Junho, 2026</span>
+                            <a href="conteudo.html?artigo=js" class="read-more">Ler Artigo <i class="fas fa-arrow-right"></i></a>
+                        </footer>
+                    </article>
+
+                    <article class="artigo-card">
+                        <header class="artigo-meta">
+                            <span class="artigo-tag">Arquitetura</span>
+                            <span class="artigo-time">8 min de leitura</span>
+                        </header>
+                        <h3 class="artigo-title">
+                            <a href="conteudo.html?artigo=arquitetura">Clean Architecture: Vale a pena aplicar em projetos pequenos?</a>
+                        </h3>
+                        <p class="artigo-excerpt">
+                            Desmistificando os conceitos de Robert C. Martin e avaliando o trade-off entre complexidade e manutenibilidade.
+                        </p>
+                        <footer class="artigo-footer">
+                            <span class="artigo-date">10 de Junho, 2026</span>
+                            <a href="conteudo.html?artigo=arquitetura" class="read-more">Ler Artigo <i class="fas fa-arrow-right"></i></a>
+                        </footer>
+                    </article>
+
+                    <article class="artigo-card">
+                        <header class="artigo-meta">
+                            <span class="artigo-tag">Carreira</span>
+                            <span class="artigo-time">4 min de leitura</span>
+                        </header>
+                        <h3 class="artigo-title">
+                            <a href="conteudo.html?artigo=carreira">A importância dos erros conscientes na evolução técnica</a>
+                        </h3>
+                        <p class="artigo-excerpt">
+                            Como errar deliberadamente em ambientes controlados acelera o seu entendimento de arquiteturas complexas.
+                        </p>
+                        <footer class="artigo-footer">
+                            <span class="artigo-date">02 de Junho, 2026</span>
+                            <a href="conteudo.html?artigo=carreira" class="read-more">Ler Artigo <i class="fas fa-arrow-right"></i></a>
+                        </footer>
+                    </article>
+                    <article class="artigo-card">
+                        <header class="artigo-meta">
+                            <span class="artigo-tag">React</span>
+                            <span class="artigo-time">6 min de leitura</span>
+                        </header>
+                        <h3 class="artigo-title">
+                            <a href="conteudo.html?artigo=react">Introdução ao React Hooks: Uma Abordagem Prática</a>
+                        </h3>
+                        <p class="artigo-excerpt">
+                            Descubra como os React Hooks podem simplificar seu código e tornar sua experiência de desenvolvimento mais produtiva.
+                        </p>
+                        <footer class="artigo-footer">
+                            <span class="artigo-date">25 de Maio, 2026</span>
+                            <a href="conteudo.html?artigo=react" class="read-more">Ler Artigo <i class="fas fa-arrow-right"></i></a>
+                        </footer>
+                    </article>
+                    <article class="artigo-card">
+                        <header class="artigo-meta">
+                            <span class="artigo-tag">CSS</span>
+                            <span class="artigo-time">7 min de leitura</span>
+                        </header>
+                        <h3 class="artigo-title">
+                            <a href="conteudo.html?artigo=tailwind">CSS Grid vs Flexbox: Quando e Como Usar Cada Um</a>
+                        </h3>
+                        <p class="artigo-excerpt">
+                            Entenda as diferenças entre CSS Grid e Flexbox e aprenda quando utilizar cada um para criar layouts mais eficientes.
+                        </p>
+                        <footer class="artigo-footer">
+                            <span class="artigo-date">18 de Maio, 2026</span>
+                            <a href="conteudo.html?artigo=css" class="read-more">Ler Artigo <i class="fas fa-arrow-right"></i></a>
+                        </footer>
+                    </article>
+                    <article class="artigo-card">
+                        <header class="artigo-meta">
+                            <span class="artigo-tag">Tailwind CSS</span>
+                            <span class="artigo-time">5 min de leitura</span>
+                        </header>
+                        <h3 class="artigo-title">
+                            <a href="conteudo.html?artigo=tailwind">O Guia Definitivo para o Tailwind CSS</a>
+                        </h3>
+                        <p class="artigo-excerpt">
+                            Descubra como o Tailwind CSS pode transformar sua abordagem ao estilo e acelerar seu processo de desenvolvimento.
+                        </p>
+                        <footer class="artigo-footer">
+                            <span class="artigo-date">10 de Junho, 2026</span>
+                            <a href="conteudo.html?artigo=tailwind" class="read-more">Ler Artigo <i class="fas fa-arrow-right"></i></a>
+                        </footer>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="sobre-section">
+            <div class="section-container sobre-grid">
+                <div class="sobre-avatar-container">
+                    <div class="avatar-glow"></div>
+                    <div class="avatar-frame">
+                        <img src="perfil.png" alt="Rute Uamusse">
+                    </div>
+                </div>
+                <div class="sobre-content">
+                    <span class="section-subtitle">Por trás das linhas de código</span>
+                    <h2>Olá, eu sou a Rute Uamusse</h2>
+                    <p>
+                        Escrevo este blog com o propósito de documentar minha evolução técnica diária e compartilhar perspectivas sinceras sobre engenharia de software. Acredito que o verdadeiro conhecimento se consolida quando somos capazes de explicar conceitos complexos de forma clara e contextualizada.
+                    </p>
+                    <p>
+                        Aqui você encontrará investigações sobre arquitetura, boas práticas de desenvolvimento e reflexões sobre o impacto humano da tecnologia.
+                    </p>
+                    <div class="sobre-social">
+                        <a href="https://github.com/Rute97" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com/in/rute-mateus-uamusse-b72a2b395" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://instagram.com/Rutemateusuamusse" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://facebook.com/Rute Mateus Uamusse" target="_blank"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="newsletter" class="newsletter-section">
+            <div class="newsletter-card">
+                <div class="newsletter-glow"></div>
+                <span class="section-subtitle">Conteúdo Direto</span>
+                <h2>Receba Insights Técnicos Sem Filtro</h2>
+                <p>Junte-se a outros desenvolvedores e receba análises detalhadas, artigos semanais e curadoria de ferramentas direto na sua caixa de entrada.</p>
+                
+                <form class="newsletter-form" onsubmit="event.preventDefault();">
+                    <div class="input-group">
+                        <i class="fas fa-envelope input-icon"></i>
+                        <input type="email" placeholder="Seu melhor e-mail" required aria-label="E-mail para newsletter">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Inscrever-se</button>
+                </form>
+                <span class="newsletter-spam-notice"><i class="fas fa-lock"></i> Zero spam. Cancele quando quiser.</span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-main">
+        <p>&copy; 2026 Rute Uamusse. Todos os direitos reservados. Desenvolvido com foco em performance e semântica.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

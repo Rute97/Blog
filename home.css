@@ -1,0 +1,167 @@
+
+/* ====================== HERO SECTION ====================== */
+.hero-bg {
+    min-height: 100vh;
+    padding-top: 50px;
+    background: linear-gradient(135deg, 
+        rgba(4, 4, 6, 0.5) 0%,
+        rgba(12, 12, 24, 0.6) 50%,
+        rgba(4, 4, 6, 0.9) 100%),
+        url('adrien-olichon-RCAhiGJsUUE-unsplash.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Efeito luminoso de estúdio no topo (Preto Brilhante) */
+.hero-bg::before {
+    content: '';
+    position: absolute;
+    width: 700px;
+    height: 400px;
+    top: -5%;
+    background: radial-gradient(circle, rgba(129, 140, 248, 0.12) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, transparent 40%, #040406 100%);
+    z-index: 1;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 0 2%;
+    position: relative;
+    z-index: 2;
+}
+
+/* Subtítulo Editorial */
+.tech-badge {
+    display: inline-flex;
+    background: rgba(206, 206, 206, 0.02);
+    border: 1px solid rgba(206, 206, 206, 0.06);
+    padding: 0.5rem 1.2rem;
+    border-radius: 100px;
+    margin-bottom: 2rem;
+}
+
+.badge-text {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.2px;
+    color: #94a3b8;
+}
+
+/* Título Principal */
+.hero-content h1 {
+    font-size: clamp(2.4rem, 5.5vw, 4.2rem);
+    margin-bottom: 1.5rem;
+    line-height: 1.15;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    color: #ffffff;
+}
+
+.text-gradient {
+    background: linear-gradient(135deg, #ffffff 20%, #c7d2fe 70%, #818cf8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-content p {
+    font-size: clamp(1.1rem, 1.8vw, 1.2rem);
+    max-width: 680px;
+    margin: 0 auto 3rem;
+    color: #94a3b8;
+}
+
+/* ====================== BOTÕES RECONFIGURADOS ====================== */
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0.9rem 2.25rem;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-primary {
+    background: #ffffff;
+    color: #040406;
+    box-shadow: 0 20px 40px rgba(255, 255, 255, 0.02);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 30px rgba(129, 140, 248, 0.25);
+    background: #818cf8;
+    color: #ffffff;
+}
+
+.btn-primary:hover .icon-arrow {
+    transform: translateY(3px);
+}
+
+.icon-arrow {
+    transition: transform 0.3s ease;
+    font-size: 0.85rem;
+}
+
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.02);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.btn-secondary:hover {
+    border-color: rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.04);
+    transform: translateY(-2px);
+}
+
+/* Indicador de Rolar Automático */
+.scroll-indicator {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+
+.mouse {
+    width: 24px;
+    height: 38px;
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    padding-top: 6px;
+}
+
+.wheel {
+    width: 4px;
+    height: 8px;
+    background: #818cf8;
+    border-radius: 2px;
+    animation: scrollWheel 1.6s infinite ease-in-out;
+}

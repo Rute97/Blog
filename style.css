@@ -1,0 +1,254 @@
+/* ====================== RESET & BASE ====================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    color: #e2e8f0;
+    background: #040406; /* Preto profundo levemente azulado para identidade tech */
+    overflow-x: hidden;
+}
+
+/* ====================== HEADER & NAVEGAÇÃO ====================== */
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background: transparent;
+    border-bottom: 1px solid rgba(255, 255, 255, 0);
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+    transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.header-container.scrolled {
+    padding: 1rem 5%;
+    background: linear-gradient(135deg, rgba(12, 12, 16, 0.85) 0%, rgba(4, 4, 6, 0.95) 100%);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6), 
+                inset 0 1px 0px rgba(255, 255, 255, 0.05);
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+
+    color: #818cf8;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo span {
+        color: #ffffff;
+}
+
+/* Tag BLOG anexada à marca */
+.logo .badge-blog {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.65rem;
+    background: rgba(129, 140, 248, 0.1);
+    color: #818cf8;
+    border: 1px solid rgba(129, 140, 248, 0.2);
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.nav-desktop {
+    display: flex;
+    align-items: center;
+    gap: 2.2rem;
+}
+
+.nav-desktop a {
+    color: #94a3b8;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+ position: relative;
+}
+.nav-desktop .news{
+    border: 2px solid #b8b8b8;
+    padding: 0.4rem 1rem;
+    border-radius: 10px;
+}
+
+.nav-desktop a::after {
+    content: "";
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background: #ffffff;/* azul vibrante */
+    transition: width 0.3s ease;
+}
+
+/* Modifique esta regra existente para incluir a classe .active */
+.nav-desktop a:hover,
+.nav-desktop a.active {
+    color: #ffffff;
+}
+
+/* Faça a linha azul abrir quando o link tiver a classe .active */
+.nav-desktop a.active::after,
+.nav-desktop a:hover::after {
+    width: 100%;
+}
+
+/* Adicione também suporte para o menu Mobile acender */
+.nav-mobile a.active {
+    color: #818cf8 !important;
+    font-weight: 600;
+}
+
+/* Link CTA de Inscrição na Newsletter */
+.nav-desktop a.nav-cta {
+    background: linear-gradient(90deg, rgba(99, 102, 241, 0.1), rgba(139, 92, 246, 0.1));
+    border: 1px solid rgba(99, 102, 241, 0.2);
+    color: #a5b4fc;
+    padding: 0.5rem 1.25rem;
+    border-radius: 6px;
+}
+
+.nav-desktop a.nav-cta:hover {
+    background: #ffffff;
+    color: #040406;
+    border-color: #ffffff;
+    transform: translateY(-1px);
+}
+.menu-toggle{
+    display: flex;
+    flex-direction: column;
+    gap:6px;
+    background:none;
+    cursor: pointer;
+    padding:4px;
+    z-index: 1100;
+}
+.menu-toggle span{
+    width: 25px;
+    height: 3px;
+    background: #fff;
+    border-radius: 2px;
+    transition:  all 0.35s ease;
+}
+.nav-mobile {
+     display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 280px;
+    height: 100vh;
+    background: #0a0a0f;
+    z-index: 1050;
+    transition: right 0.4s ease;
+    padding: 2rem;
+}
+
+.nav-mobile.active {
+    right: 0;
+}
+
+.nav-mobile div {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.nav-mobile a {
+    color: #e2e8f0;
+    text-decoration: none;
+    padding: 0.9rem;
+    border-radius: 8px;
+    transition: all .3s;
+}
+
+.nav-mobile a:hover {
+    background: rgba(129,140,248,.1);
+    color: #818cf8;
+}
+/* ====================== RESPONSIVIDADE ADICIONAL ====================== */
+@media (max-width: 968px) {
+    .sobre-grid {
+        flex-direction: column;
+        text-align: center;
+        gap: 2.5rem;
+    }
+    .newsletter-form {
+        flex-direction: column;
+    }
+    .newsletter-card {
+        padding: 3rem 1.5rem;
+    }
+}
+@keyframes scrollWheel {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(10px); opacity: 0; }
+}
+
+.menu-toggle{
+    display:none;
+}
+.menu-toggle.active span:nth-child(1) {
+    transform: rotate(45deg) translate(6px, 6px);
+}
+
+.menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(6px, -6px);
+}
+
+@media (max-width: 768px) {
+
+    .logo {
+        font-size: 0.9rem;
+        max-width: 75%;
+        overflow: hidden;
+    }
+
+
+
+    .nav-desktop {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: flex !important;
+    }
+     .header-container{
+        padding: 0.8rem 1rem;
+    }
+}
+
+/* Sistema de Animação Entrada */
+.animate {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate.fade-zoom {
+    opacity: 1;
+    transform: translateY(0);
+}

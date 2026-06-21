@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conteúdo | Blog  - Rute Uamusse</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="conteudo.css">
+</head>
+<body>
+
+    <div class="progress-bar-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+        <button class="menu-toggle-article" id="openSidebar" aria-label="Abrir menu de artigos">
+        <i class="fas fa-bars"></i>
+        </button>
+
+      <div class="layout-container">
+          <aside class="sidebar" id="sidebar">
+              <div class="sidebar-header">
+                  <a href="index.html" class="btn-back">
+                      <i class="fas fa-arrow-left"></i> Voltar ao Início
+                  </a>
+                  <button class="btn-close-sidebar" id="closeSidebar" aria-label="Fechar menu de artigos">
+                      <i class="fas fa-times"></i>
+                  </button>
+              </div>
+              
+              <div class="sidebar-content">
+                  <h2><i class="fas fa-newspaper"></i> Artigos</h2>
+                  <div class="search-box">
+                      <i class="fas fa-search search-icon"></i>
+                      <input type="text" id="searchArticle" placeholder="Pesquisar artigo...">
+                  </div>
+                  <nav class="sidebar-nav" id="sidebarNav"></nav>
+              </div>
+          </aside>
+
+        <main class="main-content">
+            <div class="article-layout">
+                
+                <article id="content" class="artigo-completo"></article>
+
+                <div id="authorCard" class="author-card-container"></div>
+
+                <section class="recomendados-section">
+                    <h3><i class="fas fa-lightbulb"></i> Continuar a Ler</h3>
+                    <div class="recomendados-grid" id="recGrid"></div>
+                </section>
+            </div>
+
+            <aside class="toc-container">
+                <div class="toc-sticky">
+                    <h3><i class="fas fa-list-ul"></i> Neste Artigo</h3>
+                    <nav id="toc" class="toc-nav"></nav>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <script src="conteudo.js"></script>
+</body>
+</html>
